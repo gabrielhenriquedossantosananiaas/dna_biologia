@@ -1,0 +1,231 @@
+/* Garantir que o body ocupe tudo */
+html, body, #root, .app-container {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+}
+
+
+
+/* Fundo de partículas */
+.particles {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+
+/* Conteúdo principal */
+.content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  padding: 5vh 5vw;
+}
+
+/* Container do Spline */
+.spline-container {
+  width: 100%;
+  max-width: 900px;
+  height: 60vh;
+  margin: 0 auto;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.4);
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .spline-container {
+    height: 40vh;
+  }
+
+  .content h1 {
+    font-size: 1.8rem;
+  }
+
+  .content p {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .spline-container {
+    height: 30vh;
+  }
+
+  .content h1 {
+    font-size: 1.5rem;
+  }
+
+  .content p {
+    font-size: 0.9rem;
+  }
+}
+
+
+.container {
+  position: absolute;
+  top: 0;
+  left: 10;
+  width: 100vw;
+  height: 100vh;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+}
+
+@keyframes techno-glow {
+  0% {
+    text-shadow:
+      0 0 5px #00BFFF, /* Brilho inicial */
+      0 0 10px #00BFFF;
+      transform: scale(1);
+      
+  }
+  50% {
+    text-shadow:
+      0 0 10px #00BFFF /* Brilho pulsante e com cor diferente */
+      0 0 10px #00BFFF,
+      0 0 40px #00BFFF;
+       transform: scale(1.02);
+  }
+  100% {
+    text-shadow:
+      0 0 5px #00BFFF, /* Volta ao brilho inicial */
+      0 0 10px #00BFFF;
+       transform: scale(1);
+  }
+}
+
+@keyframes slide-in-right {
+  0% {
+    transform: translateX(100%); /* Começa fora da tela, à direita */
+    opacity: 0; /* Opcional: começa invisível */
+  }
+  100% {
+    transform: translateX(0); /* Termina na posição normal */
+    opacity: 1; /* Opcional: fica visível */
+  }
+}
+
+@keyframes slide-in-right2 {
+  0% {
+    transform: translateX(-100%); /* Começa fora da tela, à direita */
+    opacity: 0; /* Opcional: começa invisível */
+  }
+  100% {
+    transform: translateX(0); /* Termina na posição normal */
+    opacity: 1; /* Opcional: fica visível */
+  }
+}
+
+@keyframes slide-in-right3 {
+  0% {
+    transform: translateX(100%); /* Começa fora da tela, à direita */
+    opacity: 0; /* Opcional: começa invisível */
+  }
+  100% {
+    transform: translateX(0); /* Termina na posição normal */
+    opacity: 1; /* Opcional: fica visível */
+  }
+}
+.texto1 {
+  line-height: 1.2;
+  color: #fff; 
+  padding: 3%;
+  font-size: 2.4rem;
+  width: 30%;
+  margin-right: 5%;
+  text-shadow: 0 0 5px #00BFFF, 0 0 10px #00BFFF;
+  animation: techno-glow 2s ease-in-out infinite;
+   animation: slide-in-right 3s ease-out forwards;
+   background-color: rgba(19, 19, 19, 0.4);
+   border-radius: 50px;
+}
+
+
+.texto2 {
+  line-height: 1.2;
+  color: #fff; 
+  padding: 3%;
+  font-size: 2.4rem;
+  width: 30%;
+  margin-left: 5%;
+  text-shadow: 0 0 5px #00BFFF, 0 0 10px #00BFFF;
+  animation: techno-glow 2s ease-in-out infinite;
+   animation: slide-in-right2 2s ease-out forwards;
+      background-color: rgba(19, 19, 19, 0.4);
+   border-radius: 50px;
+}
+
+.texto3 {
+  line-height: 1.2;
+  color: #fff; 
+  padding: 3%;
+  font-size: 2.4rem;
+  width: 30%;
+  margin-left: 5%;
+  text-shadow: 0 0 5px #00BFFF, 0 0 10px #00BFFF;
+  animation: techno-glow 2s ease-in-out infinite;
+   
+}
+
+
+/* Container do Spline */
+.spline-dna {
+  position: absolute;
+  width: 100%;
+  height: 200vh;
+  top: -50%;
+  left: -20%;
+  z-index: 0;
+  transform-origin: center center;
+  transition: transform 0.5s ease, left 2s ease-in-out;
+}
+
+.spline-dna-moved {
+  left: 20%;
+}
+
+.container2 {
+  position: absolute;
+  top: 0;
+  left: 10;
+  width: 100vw;
+  height: 100vh;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+
+}
+
+.container3 {
+  position: absolute;
+  top: 0;
+  left: 10;
+  width: 100vw;
+  height: 100vh;
+  z-index: 10;
+  display: flex;
+  justify-content: flex-start;
+  margin-top: 5%;
+  align-items: center;
+  flex-direction: column;
+      margin-left: 25%;
+animation: slide-in-right3 3s ease-out forwards;
+}
+
+.video{
+  margin-top: -10%;
+  height: 100vh;
+  width: 40%;
+}
+

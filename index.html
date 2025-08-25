@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Particles + React</title>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- Particles container -->
+    <div id="particles-js"></div>
+
+    <!-- React bundle -->
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+    <!-- Carregar configuração -->
+    <script>
+      particlesJS.load("particles-js", "/particlesjs-config.json", function () {
+        console.log("Particles carregado com sucesso 🚀");
+      });
+    </script>
+  </body>
+</html>
